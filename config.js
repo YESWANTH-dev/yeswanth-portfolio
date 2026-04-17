@@ -27,7 +27,7 @@ const CONFIG = {
     }
   ],
 
-  skills: ["Python", "MERN Stack", "JavaScript", "React", "Node.js", "MongoDB", "SQL", "Salesforce"],
+  skills: ["Python", "Django", "JavaScript", "React", "Node.js", "MongoDB", "SQL", "Salesforce"],
   
   projects: [
     {
