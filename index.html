@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  
+  <nav id="navbar">
+    <div class="nav-content">
+      <div class="logo">Portfolio.</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#skills-section">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    
+    <section id="hero" class="hero fade-in">
+      <div class="hero-left">
+        <div class="img-wrapper">
+          <img id="profile-img" alt="Profile">
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <p class="greeting">Hello, I'm</p>
+        <h1 id="name"></h1>
+        <h2 id="role" class="gradient-text"></h2>
+        <p class="summary">
+          I build scalable and efficient web applications with a strong focus on performance,
+          user experience, and clean code. Passionate about solving real-world problems.
+        </p>
+        <div class="links">
+          <a id="resume" class="btn primary-btn" target="_blank"><i class="fas fa-download"></i> Resume</a>
+          <a id="github" class="btn secondary-btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+          <a id="linkedin" class="btn secondary-btn" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="education fade-in">
+      <h2>Education</h2>
+    
+      <div class="education-container" id="education-container"></div>
+    </section>
+
+    <section id="skills-section" class="skills fade-in">
+      <h2>My Arsenal</h2>
+      <div class="skills-container" id="skills-container"></div>
+    </section>
+
+    
+    <section id="projects" class="projects fade-in">
+      <h2>Featured Work</h2>
+      <div class="project-container"></div>
+    </section>
+
+    
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+    
+      <p class="contact-text">
+        Let’s build something amazing together. Feel free to reach out!
+      </p>
+    
+      <form id="contact-form" class="contact-form">
+        
+        <input type="hidden" name="_subject" value="New Portfolio Message!">
+    
+        <input 
+          type="text" 
+          name="name" 
+          placeholder="Your Name" 
+          required
+        >
+    
+        <input 
+          type="email" 
+          name="email" 
+          placeholder="Your Email" 
+          required
+        >
+    
+        <textarea 
+          name="message" 
+          placeholder="Tell me about your project or purpose..." 
+          required
+        ></textarea>
+    
+        <button type="submit">Send Message</button>
+    
+      </form>
+    
+      <p id="form-status"></p>
+    
+    </section>
+    
+      <p id="form-status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> <span id="footer-name"></span>. All Rights Reserved.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
