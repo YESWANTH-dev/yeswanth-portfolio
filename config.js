@@ -1,7 +1,7 @@
 const CONFIG = {
   name: "Yeswanth Sarma Kari",
   role: "Software Developer",
-  profileImage: "images/profile.JPG", 
+  profileImage: "images/profile.jpg", 
   resumeLink: "https://drive.google.com/drive/folders/1bvAY43K7Ej452Go-JSX7mvagHjpGTxiY",
   github: "https://github.com/YESWANTH-dev",
   linkedin: "https://www.linkedin.com/in/yeswanth-sarma-kari/",
